@@ -1,3 +1,5 @@
+> **RETIRED 2026-12-28.** The neolink deployment was removed from the home k3s cluster; see `k3s/docs/app-retirement-2026-12/dependent-inventory.md`. Kept for reference only.
+
 # Neolink
 
 ![CI](https://github.com/onemorepereira/neolink/workflows/CI/badge.svg)
